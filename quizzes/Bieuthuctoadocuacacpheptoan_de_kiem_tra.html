@@ -302,7 +302,7 @@
             <span class="lbadge" id="leaveBadge" hidden></span>
         </div>
         <main>
-            <div class="info">Môn: <b>Toán học</b> &nbsp;·&nbsp; 22 câu &nbsp;·&nbsp; Thời gian: <b>40 phút</b> &nbsp;·&nbsp; Thang điểm: <b>10</b></div>
+            <div class="info">Môn: <b>Toán học</b> &nbsp;·&nbsp; 22 câu &nbsp;·&nbsp; Thời gian: <b>30 phút</b> &nbsp;·&nbsp; Thang điểm: <b>10</b></div>
             <div class="lrule" id="leaveRule" hidden></div>
             <div class="who">
                 <label for="stName">Họ và tên</label>
@@ -655,7 +655,7 @@
             var GAS_URL = "https://script.google.com/macros/s/AKfycbx7z0be9Lo3tuoULJd3POyyi0Y2Wo4IgYQm2uxPQp_Zivi47RIjRXGwBzKK_825cqEg/exec";
             var KEY = {"P1_Cau_1": "A", "P1_Cau_2": "C", "P1_Cau_3": "B", "P1_Cau_4": "C", "P1_Cau_5": "B", "P1_Cau_6": "C", "P1_Cau_7": "C", "P1_Cau_8": "C", "P1_Cau_9": "B", "P1_Cau_10": "C", "P1_Cau_11": "B", "P1_Cau_12": "B", "P2_Cau_1_a": "Đúng", "P2_Cau_1_b": "Sai", "P2_Cau_1_c": "Đúng", "P2_Cau_1_d": "Đúng", "P2_Cau_2_a": "Đúng", "P2_Cau_2_b": "Sai", "P2_Cau_2_c": "Đúng", "P2_Cau_2_d": "Đúng", "P2_Cau_3_a": "Đúng", "P2_Cau_3_b": "Đúng", "P2_Cau_3_c": "Đúng", "P2_Cau_3_d": "Sai", "P2_Cau_4_a": "Đúng", "P2_Cau_4_b": "Sai", "P2_Cau_4_c": "Đúng", "P2_Cau_4_d": "Đúng", "P3_Cau_1": "7", "P3_Cau_2": "-13", "P3_Cau_3": "-3", "P3_Cau_4": "13", "P3_Cau_5": "1010", "P3_Cau_6": "26,9"};            // {"P1_Cau_1":"B", "P2_Cau_2_a":"Đúng", "P3_Cau_3":"3.5", ...}
             var MAX_TXT = '10';
-            var TIME_MIN = (function () { var n = parseInt('40', 10); return isNaN(n) ? 0 : Math.max(0, n); })();   // phút; 0 = không đếm giờ
+            var TIME_MIN = (function () { var n = parseInt('30', 10); return isNaN(n) ? 0 : Math.max(0, n); })();   // phút; 0 = không đếm giờ
             var MAX_LEAVES = (function () {                                        // số lần được rời trang; 0 = tắt; thiếu giá trị (file cũ) = 3
                 var n = parseInt('2', 10);
                 return isNaN(n) ? 3 : Math.max(0, n);
